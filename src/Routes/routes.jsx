@@ -4,7 +4,7 @@ import HomeLayout from "../Layout/HomeLayout";
 import AuthLayout from "../Layout/AuthLayout";
 import Login from "../Component/Pages/Login";
 import Register from "../Component/Pages/Register";
-import CategoryNews from "../Component/Pages/categorynews";
+import CategoryNews from "../Component/Pages/CategoryNews";
 import NewsDetails from "../Component/Pages/NewsDetails";
 import PrivateRoutes from "./PrivateRoutes";
 
